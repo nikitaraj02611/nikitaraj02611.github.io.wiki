@@ -1,0 +1,28 @@
+Welcome to the nikitaraj02611.github.io wiki!
+html>
+        <head>
+        </head>
+         
+        <body>
+                <header>
+                        <h1><img src="logo.png" alt="FreeDOS logo" /> The FreeDOS Project</h1>
+                </header>
+
+                <nav>
+                        <a href="http://wiki.freedos.org/">Wiki</a>
+                        <a href="/download/">Download</a>
+                </nav>
+
+                <main>
+                        <h2>Welcome to FreeDOS</h2>
+                        <p><b>FreeDOS is open source software!</b> It doesn’t cost anything to download and use FreeDOS. You can also share FreeDOS for others to enjoy! And you can view and edit our source code, because all FreeDOS programs are distributed under the GNU General Public License or a similar open source software license.</p>
+                        <p><a href="http://wiki.freedos.org/">Read the wiki</a></p>
+                        <p><a href="/download/">Download FreeDOS 1.2</a></p>
+                </main>
+                 
+                <footer>
+                        <p><a href="https://twitter.com/freedos_project">Follow us on Twitter</a></p>
+                        <p>Contact me at <i>jhall@freedos.org</i></p>
+                </footer>
+        </body>
+</html>
